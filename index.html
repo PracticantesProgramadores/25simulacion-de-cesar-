@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ruleta Científica – Ciencias Naturales</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Jim+Nightshade&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="inicio" class="pantalla">
+        <h1>Ruleta Científica</h1>
+        <p style="font-size: 1.3em; margin-bottom: 30px;">Ciencias Naturales</p>
+        <button id="btnJugar">Jugar</button>
+        <button id="btnInstrucciones">Instrucciones</button>
+    </div>
+
+    <div id="instrucciones" class="pantalla oculto">
+        <h2>Instrucciones</h2>
+        <p>Gira la ruleta para obtener una letra aleatoria.</p>
+        <p>Escribe un concepto de Ciencias Naturales que comience con esa letra.</p>
+        <p>El concepto debe ser real, correcto y no repetido.</p>
+        <p>Tienes 30 segundos para responder.</p>
+        <p>Cada respuesta correcta suma 10 puntos.</p>
+        <button id="btnVolverInicio">Volver</button>
+    </div>
+
+    <div id="ruleta" class="pantalla oculto">
+        <h2>Gira la Ruleta</h2>
+        <div id="ruletaContainer">
+            <div id="ruletaCirculo">
+                <!-- Las letras se generan con JS -->
+            </div>
+            <div id="flecha"></div>
+        </div>
+        <button id="btnGirar">Girar Ruleta</button>
+        <button id="btnTerminarPartida" style="background: linear-gradient(135deg, #ff6b6b 0%, #ee5a6f 100%); display: none;">Terminar Partida</button>
+    </div>
+
+    <div id="respuesta" class="pantalla oculto">
+        <h2>Letra obtenida: <span id="letraSeleccionada"></span></h2>
+        <p>Escribe un concepto de Ciencias Naturales que comience con esta letra.</p>
+        <input type="text" id="conceptoInput" placeholder="Escribe tu concepto aquí...">
+        <div id="temporizador">Tiempo: <span id="tiempoRestante">30</span>s</div>
+        <button id="btnValidar">Validar Respuesta</button>
+        <p id="mensajeValidacion"></p>
+    </div>
+
+    <div id="final" class="pantalla oculto">
+        <h2>Juego Terminado</h2>
+        <p style="font-size: 1.2em;">Tu puntaje final:</p>
+        <p><span id="puntajeTotal"></span> puntos</p>
+        <h3>Conceptos Usados:</h3>
+        <ul id="listaConceptos"></ul>
+        <button id="btnReiniciar">Jugar de Nuevo</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
